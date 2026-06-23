@@ -1,0 +1,6 @@
+# docker-compose.yaml (DESPUÉS - tóxico)
+services:
+  app:
+    image: node:99-alpine
+    ports:
+      - "3000:3000"
